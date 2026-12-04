@@ -79,7 +79,7 @@
 							},
 							"userProperties": [],
 							"typeProperties": {
-								"variableName": "test",
+								"variableName": "test2",
 								"value": {
 									"value": "@item().table_id",
 									"type": "Expression"
@@ -101,6 +101,9 @@
 				"type": "String"
 			},
 			"start time": {
+				"type": "String"
+			},
+			"test2": {
 				"type": "String"
 			}
 		},
