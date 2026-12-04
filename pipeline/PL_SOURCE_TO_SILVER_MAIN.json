@@ -25,7 +25,7 @@
 						"partitionOption": "None"
 					},
 					"dataset": {
-						"referenceName": "AzureSqlTable1",
+						"referenceName": "AzureSqlTable2",
 						"type": "DatasetReference"
 					},
 					"firstRowOnly": false
@@ -81,7 +81,7 @@
 							"typeProperties": {
 								"variableName": "test2",
 								"value": {
-									"value": "@item().table_id",
+									"value": "@string(item().table_id)",
 									"type": "Expression"
 								}
 							}
@@ -97,9 +97,6 @@
 			}
 		},
 		"variables": {
-			"test": {
-				"type": "String"
-			},
 			"start time": {
 				"type": "String"
 			},
